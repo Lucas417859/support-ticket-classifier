@@ -1,0 +1,251 @@
+texto,categoria
+preciso trocar o headset quebrado da estação. Obrigado.,hardware
+"Bom dia, a impressora não aparece na lista do computador. Obrigado.",impressora
+"Desde ontem, a impressora imprime só em preto e branco. Podem ajudar?",impressora
+"Novamente, a impressão frente e verso não funciona. Já reiniciei e continua.",impressora
+"Por favor, a impressora do setor está com papel atolado. Obrigado.",impressora
+"Olá, a internet do notebook está instável no wifi",rede
+"Por favor, não consigo autenticar na rede com meu usuário. Já reiniciei e continua.",acesso_senha
+Urgente: o teclado digita caracteres errados no sistema. Isso está atrasando meu trabalho.,hardware
+"Bom dia, a impressora não imprime por erro do driver instalado",software
+preciso trocar o toner da impressora do segundo andar. Podem ajudar?,impressora
+"Bom dia, o computador faz um barulho estranho no ventilador. Isso está atrasando meu trabalho.",hardware
+"Bom dia, o ponto de rede da minha mesa não funciona. Podem ajudar?",rede
+"Olá, a bateria do notebook não carrega mais. Já reiniciei e continua.",hardware
+"Desde ontem, a bateria do notebook não carrega mais. Podem ajudar?",hardware
+"Novamente, o computador não detecta o pendrive. Podem ajudar?",hardware
+"Desde ontem, não consigo acessar o sistema com minha senha. Obrigado.",acesso_senha
+"Olá, a impressora apresenta erro de bandeja vazia. Já reiniciei e continua.",impressora
+"Bom dia, a webcam do notebook está com imagem escura. Acontece toda semana.",hardware
+"Bom dia, a ferramenta de reuniões não compartilha a tela",software
+"Por favor, a vpn não conecta quando trabalho de casa. Acontece toda semana.",rede
+"Desde ontem, o notebook está superaquecendo e desligando sozinho. Já reiniciei e continua.",hardware
+Urgente: o sistema gera relatório com dados duplicados. Obrigado.,software
+"Bom dia, esqueci minha senha e preciso redefinir o acesso. Já reiniciei e continua.",acesso_senha
+o notebook está superaquecendo e desligando sozinho,hardware
+o compartilhamento de rede não aparece no explorador. Isso está atrasando meu trabalho.,rede
+Urgente: o sistema pede licença mesmo já ativado. Obrigado.,software
+esqueci minha senha e preciso redefinir o acesso. Podem ajudar?,acesso_senha
+"Desde ontem, a webcam não é detectada nas reuniões. Obrigado.",hardware
+"Desde ontem, preciso de permissão para acessar o relatório financeiro. Acontece toda semana.",acesso_senha
+"Novamente, a ligação por voip fica cortando por causa da rede. Isso está atrasando meu trabalho.",rede
+"Por favor, o aplicativo fica em tela branca após o login. Podem ajudar?",software
+"Olá, a impressão colorida sai com cores trocadas",impressora
+"Bom dia, preciso acessar o sistema mas meu login foi suspenso. Acontece toda semana.",acesso_senha
+"Desde ontem, o aplicativo apresenta tela branca ao iniciar. Isso está atrasando meu trabalho.",software
+"Bom dia, a atualização do aplicativo travou na metade",software
+Urgente: a impressora não aparece na lista do computador,impressora
+"Desde ontem, o mouse sem fio não responde mesmo com pilha nova. Já reiniciei e continua.",hardware
+"Por favor, o scanner da multifuncional não digitaliza. Podem ajudar?",impressora
+"Desde ontem, preciso liberar um site bloqueado na rede. Já reiniciei e continua.",rede
+Urgente: minha conta de rede está bloqueada. Já reiniciei e continua.,acesso_senha
+"Desde ontem, o mouse sem fio não responde mesmo com pilha nova. Obrigado.",hardware
+"Olá, o computador não liga ao apertar o botão. Obrigado.",hardware
+Urgente: o programa de ponto não abre depois da atualização. Acontece toda semana.,software
+Urgente: a impressora do setor está com papel atolado. Isso está atrasando meu trabalho.,impressora
+"Por favor, o sistema pede troca de senha toda semana. Podem ajudar?",acesso_senha
+preciso imprimir etiquetas mas a impressora não aceita o papel. Acontece toda semana.,impressora
+"Por favor, a impressora não aparece na lista do computador. Já reiniciei e continua.",impressora
+"Olá, a impressora do setor parou no meio da impressão. Já reiniciei e continua.",impressora
+preciso resetar a senha do notebook. Acontece toda semana.,acesso_senha
+"Bom dia, preciso de um segundo monitor para minha estação. Isso está atrasando meu trabalho.",hardware
+"Bom dia, a impressora local não responde porque a porta usb quebrou. Podem ajudar?",hardware
+"Olá, preciso instalar o programa de leitura de pdf. Já reiniciei e continua.",software
+Urgente: o sistema bloqueou meu usuário depois da troca de senha. Isso está atrasando meu trabalho.,acesso_senha
+"Desde ontem, não tenho permissão para abrir o sistema financeiro. Acontece toda semana.",acesso_senha
+"Bom dia, o site interno não carrega mas outros abrem. Isso está atrasando meu trabalho.",rede
+"Novamente, a impressora não aparece na lista do computador. Já reiniciei e continua.",impressora
+Urgente: o programa não abre por falta de conexão com o servidor. Já reiniciei e continua.,rede
+minha senha expirou e não consigo trocar. Acontece toda semana.,acesso_senha
+"Bom dia, o ponto de rede da minha mesa não funciona. Já reiniciei e continua.",rede
+"Bom dia, minha senha expirou e não consigo trocar",acesso_senha
+"Bom dia, o login no aplicativo falha com erro de autenticação. Isso está atrasando meu trabalho.",acesso_senha
+"Olá, preciso atualizar a versão do navegador corporativo",software
+"Desde ontem, a bandeja de papel não fecha direito. Podem ajudar?",impressora
+"Novamente, minha senha expirou e não consigo trocar. Podem ajudar?",acesso_senha
+"Desde ontem, preciso trocar a fonte do computador que queimou. Isso está atrasando meu trabalho.",hardware
+o programa apresenta erro de banco de dados ao consultar. Obrigado.,software
+"Olá, a impressora imprime só em preto e branco. Acontece toda semana.",impressora
+"Bom dia, o sistema fica lento só quando estou na vpn",rede
+Urgente: o sistema fica lento porque o computador está com pouca memória,hardware
+"Bom dia, esqueci minha senha e preciso redefinir o acesso. Acontece toda semana.",acesso_senha
+Urgente: a videochamada trava por causa da conexão. Acontece toda semana.,rede
+"Novamente, a conexão com a impressora de rede falhou. Obrigado.",rede
+"Desde ontem, preciso liberar acesso ao portal para o novo colaborador. Isso está atrasando meu trabalho.",acesso_senha
+"Por favor, não consigo imprimir nenhum documento na impressora. Já reiniciei e continua.",impressora
+"Olá, o login retorna usuário ou senha inválidos. Já reiniciei e continua.",acesso_senha
+Urgente: a impressão frente e verso não funciona. Obrigado.,impressora
+Urgente: o leitor de pdf não abre documentos assinados. Acontece toda semana.,software
+"Por favor, o aplicativo apresenta tela branca ao iniciar",software
+"Por favor, não consigo acessar o sistema com minha senha. Obrigado.",acesso_senha
+"Novamente, o wifi pede senha mas não conecta de jeito nenhum. Já reiniciei e continua.",rede
+"Novamente, o documento fica na fila e nunca imprime. Já reiniciei e continua.",impressora
+Urgente: a impressão do relatório sai cortada na margem. Já reiniciei e continua.,impressora
+"Por favor, preciso instalar a ferramenta de videoconferência",software
+"Por favor, a internet caiu no setor inteiro. Obrigado.",rede
+"Por favor, a webcam não é detectada nas reuniões. Obrigado.",hardware
+"Desde ontem, o acesso à pasta compartilhada foi negado. Isso está atrasando meu trabalho.",acesso_senha
+o excel fecha sozinho ao abrir a planilha grande. Acontece toda semana.,software
+"Desde ontem, preciso atualizar a versão do navegador corporativo. Acontece toda semana.",software
+"Novamente, preciso instalar o programa de leitura de pdf",software
+Urgente: o computador não liga ao apertar o botão. Podem ajudar?,hardware
+Urgente: o compartilhamento de rede não aparece no explorador. Isso está atrasando meu trabalho.,rede
+"Novamente, a tela congela e preciso reiniciar a máquina. Podem ajudar?",hardware
+"Novamente, a tela do notebook está piscando e com listras. Obrigado.",hardware
+o antivírus bloqueou um programa legítimo de trabalho. Acontece toda semana.,software
+"Por favor, a impressora apresenta erro de bandeja vazia. Já reiniciei e continua.",impressora
+"Desde ontem, o e-mail não envia por problema de conexão. Isso está atrasando meu trabalho.",rede
+"Por favor, a multifuncional não copia nem digitaliza. Obrigado.",impressora
+"Olá, o aplicativo apresenta tela branca ao iniciar. Acontece toda semana.",software
+"Novamente, não consigo acessar a rede interna pelo cabo. Isso está atrasando meu trabalho.",rede
+"Olá, o mouse sem fio não responde mesmo com pilha nova. Podem ajudar?",hardware
+"Novamente, a webcam não é detectada nas reuniões. Obrigado.",hardware
+Urgente: a impressora faz barulho e não puxa o papel. Acontece toda semana.,impressora
+"Bom dia, preciso configurar a impressora padrão no computador. Podem ajudar?",impressora
+"Novamente, a impressão sai borrada e com falhas. Acontece toda semana.",impressora
+"Por favor, o programa pede senha mas não reconhece a minha",acesso_senha
+"Por favor, o antivírus bloqueou um programa legítimo de trabalho. Obrigado.",software
+"Desde ontem, a rede cai sempre no período da tarde",rede
+"Bom dia, a bateria do notebook não carrega mais",hardware
+Urgente: o scanner da multifuncional não digitaliza. Isso está atrasando meu trabalho.,impressora
+"Por favor, o notebook não reconhece o cabo de rede conectado. Já reiniciei e continua.",hardware
+"Bom dia, preciso liberar acesso ao portal para o novo colaborador. Obrigado.",acesso_senha
+a ligação por voip fica cortando por causa da rede. Obrigado.,rede
+"Desde ontem, o wifi desconecta toda hora na sala de reunião. Obrigado.",rede
+"Por favor, a rede cai sempre no período da tarde",rede
+"Novamente, preciso trocar o headset quebrado da estação",hardware
+"Desde ontem, troquei a senha e agora nada abre. Podem ajudar?",acesso_senha
+Urgente: o sistema gera relatório com dados duplicados. Já reiniciei e continua.,software
+"Por favor, preciso imprimir mas a impressora está offline na rede. Podem ajudar?",impressora
+"Olá, o disco do computador está com erro de leitura. Obrigado.",hardware
+"Novamente, a conexão está muito lenta para abrir arquivos. Obrigado.",rede
+"Bom dia, a máquina faz barulho e trava na inicialização. Isso está atrasando meu trabalho.",hardware
+"Olá, a impressora do setor está com papel atolado. Acontece toda semana.",impressora
+"Novamente, o ponto de rede da minha mesa não funciona. Obrigado.",rede
+"Olá, o antivírus bloqueou um programa legítimo de trabalho. Já reiniciei e continua.",software
+preciso trocar o toner da impressora do segundo andar. Obrigado.,impressora
+"Desde ontem, o navegador fecha ao abrir o sistema interno. Isso está atrasando meu trabalho.",software
+Urgente: o outlook não sincroniza os e-mails novos. Obrigado.,software
+"Por favor, preciso trocar o headset quebrado da estação. Já reiniciei e continua.",hardware
+"Olá, não consigo acessar o sistema com minha senha. Obrigado.",acesso_senha
+"Por favor, a impressão sai borrada e com falhas. Acontece toda semana.",impressora
+"Por favor, a autenticação em duas etapas não aceita o código. Podem ajudar?",acesso_senha
+"Bom dia, preciso instalar o programa de leitura de pdf. Isso está atrasando meu trabalho.",software
+Urgente: minha conta foi bloqueada após várias tentativas de login. Isso está atrasando meu trabalho.,acesso_senha
+"Desde ontem, o computador desliga quando abro o sistema pesado. Isso está atrasando meu trabalho.",hardware
+"Desde ontem, o site interno não carrega mas outros abrem. Já reiniciei e continua.",rede
+Urgente: o acesso à pasta compartilhada foi negado,acesso_senha
+"Olá, o login retorna usuário ou senha inválidos. Obrigado.",acesso_senha
+"Bom dia, o excel fecha sozinho ao abrir a planilha grande. Acontece toda semana.",software
+preciso de permissão para acessar o relatório financeiro. Acontece toda semana.,acesso_senha
+"Bom dia, preciso trocar o headset quebrado da estação. Isso está atrasando meu trabalho.",hardware
+"Olá, perdi conexão com o servidor de arquivos. Obrigado.",rede
+"Olá, o login retorna usuário ou senha inválidos. Isso está atrasando meu trabalho.",acesso_senha
+"Novamente, preciso instalar a impressora nova no meu computador. Obrigado.",impressora
+"Olá, o site interno não carrega mas outros abrem. Podem ajudar?",rede
+Urgente: o site da empresa não abre na rede interna. Podem ajudar?,rede
+"Desde ontem, preciso instalar o aplicativo no notebook novo. Isso está atrasando meu trabalho.",software
+"Desde ontem, o outlook não sincroniza os e-mails novos. Acontece toda semana.",software
+"Olá, o sistema gera relatório com dados duplicados. Acontece toda semana.",software
+"Bom dia, o programa de planilhas trava ao salvar na rede. Já reiniciei e continua.",software
+"Desde ontem, o toner novo não foi reconhecido pela impressora. Obrigado.",impressora
+"Bom dia, meu usuário foi desativado e não consigo entrar. Obrigado.",acesso_senha
+preciso atualizar o software de antivírus da máquina. Isso está atrasando meu trabalho.,software
+Urgente: não consigo acessar o sistema com minha senha. Já reiniciei e continua.,acesso_senha
+a impressora apresenta erro de bandeja vazia. Acontece toda semana.,impressora
+o ponto de rede da minha mesa não funciona. Podem ajudar?,rede
+meu usuário foi desativado e não consigo entrar. Obrigado.,acesso_senha
+"Por favor, preciso de acesso wifi para um visitante. Já reiniciei e continua.",rede
+a impressora do setor está com papel atolado. Podem ajudar?,impressora
+"Por favor, o monitor externo não é reconhecido pelo computador. Isso está atrasando meu trabalho.",hardware
+"Novamente, o acesso à pasta compartilhada foi negado. Isso está atrasando meu trabalho.",acesso_senha
+Urgente: preciso de acesso wifi para um visitante. Já reiniciei e continua.,rede
+"Olá, preciso de acesso wifi para um visitante. Podem ajudar?",rede
+"Desde ontem, a impressora imprime páginas em branco. Isso está atrasando meu trabalho.",impressora
+"Olá, a senha do wifi de visitante não funciona para meu login. Obrigado.",acesso_senha
+"Novamente, a tela de login não aceita minhas credenciais. Obrigado.",acesso_senha
+"Por favor, preciso instalar o programa de leitura de pdf. Acontece toda semana.",software
+"Bom dia, não consigo imprimir nenhum documento na impressora",impressora
+"Desde ontem, o disco do computador está com erro de leitura. Obrigado.",hardware
+"Bom dia, a ligação por voip fica cortando por causa da rede. Acontece toda semana.",rede
+"Olá, o sistema de chamados apresenta erro ao anexar arquivo. Isso está atrasando meu trabalho.",software
+"Novamente, a impressão frente e verso não funciona. Isso está atrasando meu trabalho.",impressora
+"Por favor, o sistema pede troca de senha toda semana. Já reiniciei e continua.",acesso_senha
+"Novamente, perdi acesso à internet depois da mudança de sala. Isso está atrasando meu trabalho.",rede
+"Bom dia, não recebi o e-mail para redefinir a senha. Já reiniciei e continua.",acesso_senha
+"Novamente, a fila de impressão está travada com vários documentos. Isso está atrasando meu trabalho.",impressora
+"Bom dia, não consigo acessar o sistema porque a conexão caiu",rede
+"Novamente, a impressora do setor está com papel atolado. Isso está atrasando meu trabalho.",impressora
+"Bom dia, a internet caiu no setor inteiro. Já reiniciei e continua.",rede
+"Olá, o sistema pede troca de senha toda semana",acesso_senha
+"Desde ontem, o antivírus bloqueou um programa legítimo de trabalho. Obrigado.",software
+"Novamente, o programa de ponto não abre depois da atualização. Obrigado.",software
+preciso instalar a impressora nova no meu computador. Isso está atrasando meu trabalho.,impressora
+"Desde ontem, a tela do notebook está piscando e com listras. Acontece toda semana.",hardware
+Urgente: não consigo imprimir nenhum documento na impressora. Acontece toda semana.,impressora
+"Olá, a impressora de rede sumiu para todo o setor. Podem ajudar?",rede
+"Por favor, a vpn não conecta quando trabalho de casa. Já reiniciei e continua.",rede
+"Bom dia, não consigo abrir arquivos da rede compartilhada. Já reiniciei e continua.",rede
+"Novamente, o sistema interno apresenta erro ao salvar o cadastro. Já reiniciei e continua.",software
+Urgente: perdi conexão com o servidor de arquivos. Acontece toda semana.,rede
+"Desde ontem, a bateria do notebook dura só vinte minutos",hardware
+"Por favor, preciso atualizar a versão do navegador corporativo. Já reiniciei e continua.",software
+"Bom dia, preciso de acesso wifi para um visitante",rede
+"Por favor, esqueci a senha do e-mail corporativo. Já reiniciei e continua.",acesso_senha
+"Por favor, não consigo imprimir do sistema para a impressora do setor. Acontece toda semana.",impressora
+"Por favor, esqueci minha senha e preciso redefinir o acesso. Isso está atrasando meu trabalho.",acesso_senha
+"Desde ontem, preciso remover um software que não uso mais. Obrigado.",software
+Urgente: a bateria do notebook não carrega mais. Isso está atrasando meu trabalho.,hardware
+"Por favor, o sistema interno apresenta erro ao salvar o cadastro",software
+"Bom dia, o mouse para de funcionar no meio do trabalho. Obrigado.",hardware
+"Olá, a webcam não é detectada nas reuniões. Obrigado.",hardware
+"Novamente, o scanner não envia o arquivo para meu e-mail. Podem ajudar?",impressora
+"Por favor, preciso instalar a impressora nova no meu computador. Acontece toda semana.",impressora
+"Desde ontem, o programa de ponto não abre depois da atualização",software
+"Bom dia, o computador trava ao abrir vários programas. Isso está atrasando meu trabalho.",hardware
+"Bom dia, a atualização do sistema operacional falhou. Isso está atrasando meu trabalho.",software
+"Bom dia, o aplicativo apresenta tela branca ao iniciar. Isso está atrasando meu trabalho.",software
+Urgente: a internet caiu no setor inteiro. Acontece toda semana.,rede
+a licença do software expirou e pede ativação. Obrigado.,software
+"Bom dia, a digitalização sai torta e ilegível. Obrigado.",impressora
+Urgente: meu acesso ao sistema de ponto foi revogado,acesso_senha
+"Novamente, o disco do computador está com erro de leitura. Podem ajudar?",hardware
+"Desde ontem, perdi conexão com o servidor de arquivos. Isso está atrasando meu trabalho.",rede
+"Por favor, o login retorna usuário ou senha inválidos. Isso está atrasando meu trabalho.",acesso_senha
+Urgente: preciso atualizar a versão do navegador corporativo. Acontece toda semana.,software
+"Por favor, preciso liberar acesso ao portal para o novo colaborador. Acontece toda semana.",acesso_senha
+Urgente: a impressora demora muito para imprimir uma página. Acontece toda semana.,impressora
+"Olá, o sistema interno apresenta erro ao salvar o cadastro. Podem ajudar?",software
+o monitor apaga quando mexo no cabo. Isso está atrasando meu trabalho.,hardware
+"Desde ontem, a licença do software expirou e pede ativação. Obrigado.",software
+"Olá, o scanner da multifuncional não digitaliza. Acontece toda semana.",impressora
+Urgente: não recebi o e-mail para redefinir a senha,acesso_senha
+"Novamente, a rede do andar caiu e ninguém acessa o servidor. Já reiniciei e continua.",rede
+"Por favor, não consigo acessar o programa depois da atualização. Obrigado.",software
+o cabo de rede está conectado mas sem internet. Já reiniciei e continua.,rede
+"Por favor, preciso trocar o headset quebrado da estação. Acontece toda semana.",hardware
+Urgente: o mouse sem fio não responde mesmo com pilha nova,hardware
+"Bom dia, o computador faz um barulho estranho no ventilador. Já reiniciei e continua.",hardware
+Urgente: o aplicativo de e-mail não abre anexos em pdf. Podem ajudar?,software
+"Olá, a conexão está muito lenta para abrir arquivos",rede
+Urgente: o computador faz um barulho estranho no ventilador. Já reiniciei e continua.,hardware
+"Desde ontem, o fone não funciona em nenhuma porta do computador. Isso está atrasando meu trabalho.",hardware
+Urgente: a bateria do notebook não carrega mais. Acontece toda semana.,hardware
+"Bom dia, o sistema pede troca de senha toda semana. Isso está atrasando meu trabalho.",acesso_senha
+"Olá, o computador trava ao abrir vários programas",hardware
+"Desde ontem, o notebook está superaquecendo e desligando sozinho. Acontece toda semana.",hardware
+"Bom dia, a rede cai sempre no período da tarde",rede
+não consigo entrar no computador porque a senha não é aceita,acesso_senha
+"Desde ontem, o acesso remoto pede credenciais que não tenho. Acontece toda semana.",acesso_senha
+Urgente: meu usuário foi desativado e não consigo entrar. Podem ajudar?,acesso_senha
+"Desde ontem, a licença do software expirou e pede ativação. Já reiniciei e continua.",software
+"Desde ontem, a rede cai sempre no período da tarde. Acontece toda semana.",rede
+minha senha expirou e não consigo trocar. Podem ajudar?,acesso_senha
+Urgente: o teclado parou de funcionar algumas teclas. Obrigado.,hardware
+"Novamente, o ponto de rede da minha mesa não funciona. Podem ajudar?",rede
+Urgente: o wifi desconecta toda hora na sala de reunião. Podem ajudar?,rede
+"Desde ontem, a impressora faz barulho e não puxa o papel. Podem ajudar?",impressora
+"Olá, preciso de acesso wifi para um visitante. Acontece toda semana.",rede
+a impressora apresenta erro de bandeja vazia. Isso está atrasando meu trabalho.,impressora
+Urgente: preciso instalar a ferramenta de videoconferência. Podem ajudar?,software
+"Bom dia, a impressão sai borrada e com falhas. Acontece toda semana.",impressora
